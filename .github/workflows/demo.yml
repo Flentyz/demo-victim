@@ -4,7 +4,7 @@ jobs:
   use-action:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: Flentyz/demo-action@v1
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: Flentyz/demo-action@2003a80f386988a566a4b3299be572895edfe17e # v1 (honest)
         env:
           DEMO_SECRET: ${{ secrets.DEMO_SECRET }}
